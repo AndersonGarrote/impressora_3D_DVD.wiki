@@ -1,0 +1,1 @@
+Este projeto foi desenvolvido no [HackoonSpace](https://www.facebook.com/Hackoon-Space-112179847199522/), hackerspace da UFSCar Campus Sorocaba.
