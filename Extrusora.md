@@ -4,5 +4,6 @@ Nesta seção abordaremos a parte da **extrusora** da impressora, dividida no mo
 
 # Bico Extrusor
 
-![Hotend v6](https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/hotend.jpg =250x250)
+
+<img src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/hotend.jpg" width="48">
 ![Extrusora](https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/extrusora.jpg)
