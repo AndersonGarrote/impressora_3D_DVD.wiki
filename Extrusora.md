@@ -3,3 +3,5 @@ Nesta seção abordaremos a parte da **extrusora** da impressora, dividida no mo
 # Motor de Extrusão
 
 # Bico Extrusor
+
+![Hotend v6](Images/hotend)
