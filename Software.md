@@ -18,6 +18,6 @@ Existem softwares usados para automatizar esta etapa, que geram instruções em 
 
 Essa conversão do modelo em Código-G de forma automatizada por software é realizada por um [fatiador](https://pt.wikipedia.org/wiki/Fatiador_(impress%C3%A3o_3D)) (_slicer_), que transforma o objeto em pequenas "fatias" que serão preenchidas pelo material de impressão.
 
-Existem diversos exemplos de softwares que realizam essa etapa, como [Cura](https://ultimaker.com/software/ultimaker-cura), [Repetier Host](https://www.repetier.com/), [PrintRun](https://www.pronterface.com/) e [OctoPrint](https://octoprint.org/) Diversos deles, além de fazer o fatiamento, também trazem outros recursos úteis para a impressão, como calcular a duração e a quantidade de filamento necessária para uma peça, atuar como um servidor de comunicação serial com a impressora ou até exibir em tempo real o que está sendo impresso. 
+Existem diversos exemplos de softwares que realizam essa etapa, como [Cura](https://ultimaker.com/software/ultimaker-cura), [Repetier Host](https://www.repetier.com/), [PrintRun](https://www.pronterface.com/) e [OctoPrint](https://octoprint.org/). Diversos deles, além de fazer o fatiamento, também trazem outros recursos úteis para a impressão, como calcular a duração e a quantidade de filamento necessária para uma peça, atuar como um servidor de comunicação serial com a impressora ou até exibir em tempo real o que está sendo impresso. 
 
 # Firmware de Controle
