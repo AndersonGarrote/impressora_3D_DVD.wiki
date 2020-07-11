@@ -23,7 +23,7 @@ Princípio de operação
 ---------------------
 Para descrever a operação de um motor de passo vamos utilizar um diagrama simplificado de um motor de passo de ímã permante conforme a figura a seguir:
 
-<center><div><img src="motor.png" /></div></center>
+<div style="text-align:center"><img src="motor.png" /></div>
 
 
 
