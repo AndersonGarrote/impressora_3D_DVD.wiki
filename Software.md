@@ -12,4 +12,10 @@ Outra alternativa é realizar a modelagem das peças, usando um software de CAD,
 
 # Automação de Manufatura (CAM)
 
+Dentro do processo de impressão em 3D, exite uma etapa de conversão do mapeamento dos modelos 3D em uma sequência de instruções de movimentação, para que a impressora consiga realizar os movimentos necessários e o material derretido seja colocado na posição correta. 
+
+Existem softwares usados para automatizar esta etapa, que geram instruções em [Código-G](https://pt.wikipedia.org/wiki/C%C3%B3digo_G) (_G-Code_) uma linguagem de programação de máquinas padronizada que é usada em impressão 3D e máquinas CNC (Comando Numérico Computadorizado), a partir dos arquivos de modelos 3D. De forma geral o programa escrito em Código-G determina a sequência de posições que a ponta de extrusão percorrerá dentro da área da impressão, a velocidade do movimento, a temperatura do derretimento, além de outros parâmetros.
+
+Essa conversão do modelo em Código-G de forma automatizada por software é realizada por um [fatiador](https://pt.wikipedia.org/wiki/Fatiador_(impress%C3%A3o_3D)) (_slicer_), que transforma o objeto em pequenas "fatias" que serão preenchidas pelo material de impressão.
+
 # Firmware de Controle
