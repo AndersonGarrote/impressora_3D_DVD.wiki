@@ -11,7 +11,8 @@ Para o bico extrusor, utilizaremos um módulo extrusor HotEnd V6, que é constit
 
 <img alt="Mangueira" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/mangueira.jpg" width="350px"></img>
 
-
+A imagem abaixo mostra as três principais partes do módulo, pelas quais o filamento escolhido deverá passar.
 
 <img alt="Divisões da extrusora" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/extrusora_partes.jpg" width="350px"></img>
 
+Os filamentos indicados para esta versão do HotEnd são de 1,75mm. Ainda estamos realizando testes para descobrir qual o melhor material para realizar as impressões.
