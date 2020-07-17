@@ -3,6 +3,7 @@ Nesta seção abordaremos a parte da **extrusora** da impressora, dividida no mo
 # Motor de Extrusão
 
 # Bico Extrusor
+Para o bico extrusor, utilizaremos um módulo extrusor HotEnd V6, que é constituído por um termistor, um cooler, um bico de 0,3mm, um bloco aquecedor de alumínio e uma mangueira para o filamento.
 
 <img alt="Hotend v6" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/hotend.jpg" width="350px"></img>
 
