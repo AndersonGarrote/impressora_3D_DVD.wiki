@@ -7,6 +7,11 @@ Para o bico extrusor, utilizaremos um módulo extrusor HotEnd V6, que é constit
 
 <img alt="Hotend v6" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/hotend.jpg" width="350px"></img>
 
+<figure class="image">
+  <img alt="Hotend v6" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/hotend.jpg" width="350px"></img>
+  <figcaption>{{ include.description }}</figcaption>
+</figure>
+
 <img alt="Extrusora" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/extrusora.jpg" width="350px"></img>
 
 <img alt="Divisões da extrusora" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/extrusora_partes.jpg" width="350px"></img>
