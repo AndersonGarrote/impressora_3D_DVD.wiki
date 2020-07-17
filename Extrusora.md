@@ -21,4 +21,4 @@ A imagem abaixo mostra as três principais partes do módulo, pelas quais o fila
 * Na segunda, em verde, temos o local onde ocorrerá o derretimento, com a presença de um cooler para regular a temperatura;
 * Na terceira, em azul, temos o bico, que realizará o deposito do material para a impressão. Aqui também está o termistor, que medirá a temperatura do componente.
 
-Os filamentos indicados para esta versão do HotEnd são de 1,75mm. A temperatura máxima recomendada é de 285°C. Ainda estamos realizando testes para descobrir qual o melhor material para realizar as impressões.
+Os filamentos indicados para esta versão do HotEnd são de 1,75mm. A temperatura máxima recomendada é de [285°C](https://e3d-online.dozuki.com/Wiki/Maximum_temperatures_for_the_V6). Ainda estamos realizando testes para descobrir qual o melhor material para realizar as impressões.
