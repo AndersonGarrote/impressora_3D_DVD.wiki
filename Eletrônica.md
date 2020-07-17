@@ -28,13 +28,9 @@ que é um componente elétrico que se consiste de um errolamento de fios, geralm
 
 Para descrever a operação de um motor de passo vamos utilizar um diagrama simplificado de um motor de passo de ímã permante conforme a figura a seguir:
 
-<<<<<<< HEAD
 ![Motor](motor.png)
 
 Neste motor simplificado,vamos chamar as bobinas do estator de Ba e Bb, assim os terminais das bobinas serão, respectivamente, Ba0, Ba1, Bb0 e Bb1. Considerando a condição incial em que as boninas são alimentadas da seguinte forma: Ba0 - positiva (Ba0(+)), Ba1 - negativa (Ba0(-)), Bb0 - positiva (Bb0(+)), Bb1 - negativa (Bb0(-)). Observe, na figura abaixo, a forma com que os polos formados pela corrente no eletroímã se alinham com os polos do ímã permanente do estator.
-=======
-<div style="left: 100px"><img src="motor.png" /></div>
->>>>>>> 16111615196fd8b10fabe7b20b2143a804fa1fa8
 
 ![posição 1](pos_1.png)
 
