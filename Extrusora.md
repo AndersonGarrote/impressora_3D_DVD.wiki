@@ -15,6 +15,8 @@ A imagem abaixo mostra as três principais partes do módulo, pelas quais o fila
 
 <img alt="Divisões da extrusora" src="https://github.com/AndersonGarrote/impressora_3D_DVD/blob/master/Imagens/extrusora_partes.jpg" width="350px"></img>
 
-Na primeira, em vermelho, temos o conector da mangueira, por onde o filamento é recebido. Na segunda, em verde, temos o local onde ocorrerá o derretimento. Na terceira, em azul, temos o bico, que realizará o deposito do material para a impressão.
+* Na primeira, em vermelho, temos o conector da mangueira, por onde o filamento é recebido após ser deslocado pelo motor da extrusora; 
+* Na segunda, em verde, temos o local onde ocorrerá o derretimento, com a presença de um cooler para regular a temperatura;
+* Na terceira, em azul, temos o bico, que realizará o deposito do material para a impressão. Aqui também está o termistor, que medirá a temperatura do componente.
 
 Os filamentos indicados para esta versão do HotEnd são de 1,75mm. Ainda estamos realizando testes para descobrir qual o melhor material para realizar as impressões.
