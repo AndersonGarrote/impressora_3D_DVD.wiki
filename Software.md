@@ -27,4 +27,5 @@ A última etapa que envolve software para realizar a impressão é executada den
 Em geral isso é realizado por um microcontrolador ou um microprocessador, dentro da própria impressora. Alguns exemplos de softwares que desempenham essa função são o [Teacup](https://github.com/Traumflug/Teacup_Firmware) que é compatível com Arduino UNO e o [Marlin](https://marlinfw.org/), compatível com o Arduino MEGA.
 
 Veja mais sobre o funcionamento eletrônico da impressora na página [Eletrônica](./Eletr%C3%B4nica) da wiki.
+
 Veja mais sobre a extrusora da impressora na página [Extrusora](./Extrusora) da wiki.
