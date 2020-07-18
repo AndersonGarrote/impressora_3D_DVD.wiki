@@ -1,6 +1,7 @@
 Nesta seção abordaremos a parte da **extrusora** da impressora, dividida no motor de extrusão e no bico extrusor.
 
 # Motor de Extrusão
+O motor de extrusão, responsável por deslocar o filamento de impressão, será feito a partir de um motor de passo, em conjunto com uma estrutura de fixação na impressora.
 
 # Bico Extrusor
 Para o bico extrusor, utilizaremos um módulo extrusor [HotEnd V6](https://e3d-online.dozuki.com/c/V6), que é constituído por um termistor, um cooler, um bico de 0,3mm, um bloco aquecedor de alumínio e uma mangueira para o filamento. Diversos outros projetos parecidos utilizam este mesmo componente, diante do preço acessível e da praticidade.
