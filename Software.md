@@ -21,3 +21,10 @@ Essa conversão do modelo em Código-G de forma automatizada por software é rea
 Existem diversos exemplos de softwares que realizam essa etapa, como [Cura](https://ultimaker.com/software/ultimaker-cura), [Repetier Host](https://www.repetier.com/), [PrintRun](https://www.pronterface.com/) e [OctoPrint](https://octoprint.org/). Diversos deles, além de fazer o fatiamento, também trazem outros recursos úteis para a impressão, como calcular a duração e a quantidade de filamento necessária para uma peça, atuar como um servidor de comunicação serial com a impressora ou até exibir em tempo real o que está sendo impresso. 
 
 # Firmware de Controle
+
+A última etapa que envolve software para realizar a impressão é executada dentro da impressora, convertendo as instruções recebidas em Código-G em pulsos eletroeletrônicos que serão enviados para os componentes, como os motores de passo de movimentação, o bico extrusor, o motor de extrusão, entre outros componentes.
+
+Em geral isso é realizado por um microcontrolador ou um microprocessador, dentro da própria impressora. Alguns exemplos de softwares que desempenham essa função são o [Teacup](https://github.com/Traumflug/Teacup_Firmware) que é compatível com Arduino UNO e o [Marlin](https://marlinfw.org/), compatível com o Arduino MEGA.
+
+Veja mais sobre o funcionamento eletrônico da impressora na página [Eletrônica](./Eletr%C3%B4nica) da wiki.
+Veja mais sobre a extrusora da impressora na página [Extrusora](./Extrusora) da wiki.
