@@ -21,19 +21,19 @@ Basicamente, existem três tipos de motores de passo:
 Princípio de operação
 ---------------------
 Um componente fundamental de qualquer motor elétrico é o [Eletroímã](https://pt.wikipedia.org/wiki/Eletro%C3%ADm%C3%A3)
-que é um componente elétrico que se consiste de um errolamento de fios, geralmente de cobre, podendo te um núcleo de material ferromagnético. Quando uma corrente elétrica passa através da bobinas, um campo magnético é produzido e, quando a corrente elétrica é retirada, o campo magnético desaparece. Os polos do campo magnético gerado podem ser deduzidos através da [regra da mão direita](https://pt.wikipedia.org/wiki/Regra_de_Fleming). A figura abaixo aparesenta a posição dos polos relativos à bobina do eletroímã.
+que é um componente elétrico que se consiste de um errolamento de fios, geralmente de cobre, podendo te um núcleo de material ferromagnético. Quando uma corrente elétrica passa através da bobinas, um campo magnético é produzido e, quando a corrente elétrica é retirada, o campo magnético desaparece. Os polos do campo magnético gerado podem ser deduzidos através da [regra da mão direita](https://pt.wikipedia.org/wiki/Regra_de_Fleming). A figura abaixo apresenta a posição dos polos relativos à bobina do eletroímã.
 
 ![Polos Bobinas](polo_bobina.png)
 
-Para descrever a operação de um motor de passo vamos utilizar um diagrama simplificado de um motor de passo de ímã permante conforme a figura a seguir:
+Para descrever a operação de um motor de passo vamos utilizar um diagrama simplificado de um motor de passo de ímã permanente conforme a figura a seguir:
 
 ![Motor](motor.png)
 
-Neste motor simplificado, vamos chamar as bobinas do estator de Ba e Bb, assim os terminais das bobinas serão, respectivamente, Ba0, Ba1, Bb0 e Bb1. Considerando a condição incial em que as boninas são alimentadas da seguinte forma: Ba0 - positiva (Ba0(+)), Ba1 - negativa (Ba0(-)), Bb0 - positiva (Bb0(+)), Bb1 - negativa (Bb0(-)). Observe, na figura abaixo, a forma com que os polos formados pela corrente no eletroímã se alinham com os polos do ímã permanente do estator.
+Neste motor simplificado, vamos chamar as bobinas do estator de Ba e Bb, assim os terminais das bobinas serão, respectivamente: Ba0, Ba1, Bb0 e Bb1. Considerando a condição incial em que as boninas são alimentadas, suas polaridades se apresentam da seguinte forma: Ba0 - positiva (Ba0(+)), Ba1 - negativa (Ba0(-)), Bb0 - positiva (Bb0(+)), Bb1 - negativa (Bb0(-)). Observe, na figura abaixo, a forma com que os polos formados pela corrente no eletroímã se alinham com os polos do ímã permanente do estator.
 
 ![posição 1](pos_1.png)
 
-Agora, alterando a polaridade da bobina a, ficando: Ba0(-), Ba0(+), Bb0(+) e Bb0(-). Perceba que, através da mudança de polaridade na bobina Ba, o rotor é atraído e rotacionado 90° da sua posição anteiror.
+Agora, alterando a polaridade da bobina Ba, ficando: Ba0(-), Ba0(+), Bb0(+) e Bb0(-). Perceba que, através da mudança de polaridade na bobina Ba, o rotor é atraído e rotacionado 90° da sua posição anteiror.
 
 ![posição 2](pos_2.png)
 
@@ -45,7 +45,7 @@ Alterando a polaridade da bobina Ba, ficando: Ba0(+), Ba0(-), Bb0(-) e Bb0(+). C
 
 ![posição 4](pos_4.png)
 
-Após este passo, podemos retornar ao primeiro passo e completar a rotação do rotor. A tabela abaixo mostra um resumo dos passos do motor.
+Após este passo, podemos retornar ao primeiro e completar uma rotação completa do rotor. A tabela abaixo mostra um resumo dos passos do motor.
 
 | Nº Passo | Ba0 | Ba1 | Bb0 | Bb1 |
 |:--------:|:---:|:---:|:---:|:---:|
